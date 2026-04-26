@@ -335,19 +335,16 @@ This repository is intentionally built as a **flagship architect-level portfolio
 
 ### Senior Java Full Stack Developer | Spring Boot | Microservices | AWS | React | Kafka
 
-<br>
 
 <a href="https://www.linkedin.com/in/ram-paraselli" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<br><br>
 
 <a href="https://github.com/Paraselli" target="_blank">
   <img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<br><br>
 
 <a href="mailto:ramjavadev18@gmail.com"><b>[ramjavadev18@gmail.com](mailto:ramjavadev18@gmail.com)</b></a>
 
