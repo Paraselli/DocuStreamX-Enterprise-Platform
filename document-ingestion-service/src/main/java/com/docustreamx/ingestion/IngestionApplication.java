@@ -1,0 +1,1 @@
+package com.docustreamx.ingestion; public class IngestionApplication { public static void main(String[] args){} }
